@@ -20,17 +20,21 @@ These screenshots were created by K8s Escape Room contributors. Their project li
 
 ## Images
 
-All pictures were AI-generated with [NightCafé](https://creator.nightcafe.studio/) and are provided as-is.
+Except for the Steadforce assets listed below, pictures were AI-generated with [NightCafé](https://creator.nightcafe.studio/) and are provided as-is.
 According to the [NightCafé terms](https://nightcafe.studio/policies/terms-of-service), the rights in generated artworks belong to the creator and may be used commercially.
 NightCafé gives no warranty that copyright can be claimed in AI-generated artwork or that it does not infringe third-party rights, and neither do we.
 
 The inventory below records the current asset attributions. `Apache-2.0` is the project license attribution; it is not a warranty of ownership or non-infringement. Entries marked **TODO: Verify** have unresolved source or license information.
 
+The following copyright notice applies to `favicon.png` and `banner.png` assets listed below:
+
+> The Steadforce logo, favicon, and “STEADFORCE” wordmark are the property of Steadforce GmbH and are not part of this repository’s open-source license. They may only be used to run this project. Any other use, modification, or redistribution requires the prior written consent of Steadforce GmbH.
+
 | File | Source | License / status |
 |------|--------|------------------|
-| `init.d/02.frontend/escape-room-frontend/public/favicon.png` | **TODO: Verify** | **TODO: Verify** |
+| `init.d/02.frontend/escape-room-frontend/public/favicon.png` | Steadforce GmbH | Excluded from Apache-2.0; usage restricted (see notice above) |
 | `init.d/02.frontend/escape-room-frontend/src/assets/background.jpg` | NightCafé AI | Apache-2.0 |
-| `init.d/02.frontend/escape-room-frontend/src/assets/banner.png` | NightCafé AI | Apache-2.0 |
+| `init.d/02.frontend/escape-room-frontend/src/assets/banner.png` | Steadforce GmbH | Excluded from Apache-2.0; usage restricted (see notice above) |
 | `init.d/02.frontend/escape-room-frontend/src/assets/cat.png` | NightCafé AI | Apache-2.0 |
 | `init.d/02.frontend/escape-room-frontend/src/assets/closedtome.png` | NightCafé AI | Apache-2.0 |
 | `init.d/02.frontend/escape-room-frontend/src/assets/noanswers.png` | NightCafé AI | Apache-2.0 |
@@ -38,7 +42,7 @@ The inventory below records the current asset attributions. `Apache-2.0` is the 
 | `init.d/02.frontend/escape-room-frontend/src/assets/orb.png` | NightCafé AI | Apache-2.0 |
 | `init.d/02.frontend/escape-room-frontend/src/assets/redcircle.png` | NightCafé AI | Apache-2.0 |
 | `resources/background.jpg` | NightCafé AI | Apache-2.0 |
-| `resources/banner.png` | **TODO: Verify** | **TODO: Verify** |
+| `resources/banner.png` | Steadforce GmbH | Excluded from Apache-2.0; usage restricted (see notice above) |
 | `resources/noanswers.png` | NightCafé AI | Apache-2.0 |
 | `resources/orb.png` | NightCafé AI | Apache-2.0 |
 | `resources/photoframe/photo0.png` | NightCafé AI | Apache-2.0 |
