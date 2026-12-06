@@ -21,7 +21,7 @@ ENV BUILDX_VERSION=v0.39.1
 ENV DOCKER_VERSION=29.10.1
 # https://github.com/derailed/k9s/releases
 # renovate: datasource=github-releases depName=derailed/k9s
-ENV K9S_VERSION=v0.51.0
+ENV K9S_VERSION=v0.60.0
 # https://github.com/nklmilojevic/sofka/releases
 # renovate: datasource=github-releases depName=nklmilojevic/sofka
 ENV SOFKA_VERSION=v0.42.1
