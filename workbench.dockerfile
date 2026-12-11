@@ -18,7 +18,7 @@ ENV KIND_VERSION=v0.33.0
 ENV BUILDX_VERSION=v0.39.1
 # https://docs.docker.com/engine/release-notes
 # renovate: datasource=docker depName=docker.io/docker versioning=docker
-ENV DOCKER_VERSION=29.10.1
+ENV DOCKER_VERSION=29.10.2
 # https://github.com/derailed/k9s/releases
 # renovate: datasource=github-releases depName=derailed/k9s
 ENV K9S_VERSION=v0.60.0
