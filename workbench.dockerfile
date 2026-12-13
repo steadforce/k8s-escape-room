@@ -27,7 +27,7 @@ ENV K9S_VERSION=v0.60.0
 ENV SOFKA_VERSION=v0.44.1
 # https://github.com/mikefarah/yq/releases
 # renovate: datasource=github-releases depName=mikefarah/yq
-ENV YQ_VERSION=v4.54.3
+ENV YQ_VERSION=v4.55.1
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
